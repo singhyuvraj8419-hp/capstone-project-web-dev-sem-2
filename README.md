@@ -112,11 +112,12 @@ npm run preview
 
 ### Dashboard
 
-![Dashboard](./screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard-1.png)
+![Dashboard](./screenshots/dashboard-2.png)
 
 ### Favorites
 
-![Favorites](./screenshots/favorites.png)
+![Favourites](./screenshots/favourites.png)
 
 ---
 
