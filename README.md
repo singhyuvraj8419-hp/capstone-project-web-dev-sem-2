@@ -132,8 +132,8 @@ npm run preview
 
 ## Author
 
-**Name:** Yash Verma
-**Roll Number:** 2501730159
+**Name:** Yuvraj Singh
+**Roll Number:** 2501350009
 
 ---
 
